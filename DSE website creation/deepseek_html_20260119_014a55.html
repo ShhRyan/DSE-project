@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyZen - AI-Powered DSE Preparation</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+HK:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-left">
+                <div class="logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <span class="logo-text">StudyZen</span>
+                </div>
+                <div class="nav-search">
+                    <i class="fas fa-search"></i>
+                    <input type="text" placeholder="Search lessons, topics, or questions...">
+                </div>
+            </div>
+            <div class="nav-right">
+                <a href="#" class="nav-item active">
+                    <i class="fas fa-home"></i>
+                    <span>Home</span>
+                </a>
+                <a href="#study" class="nav-item">
+                    <i class="fas fa-book-open"></i>
+                    <span>Study</span>
+                </a>
+                <a href="#practice" class="nav-item">
+                    <i class="fas fa-pen-fancy"></i>
+                    <span>Practice</span>
+                </a>
+                <a href="#progress" class="nav-item">
+                    <i class="fas fa-chart-line"></i>
+                    <span>Progress</span>
+                </a>
+                <a href="#profile" class="nav-item profile">
+                    <div class="avatar">
+                        <i class="fas fa-user"></i>
+                    </div>
+                </a>
+            </div>
+            <div class="mobile-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Dashboard -->
+    <main class="dashboard">
+        <!-- Left Sidebar - Quick Stats -->
+        <aside class="sidebar">
+            <div class="user-card">
+                <div class="user-info">
+                    <div class="avatar-large">
+                        <i class="fas fa-user-graduate"></i>
+                    </div>
+                    <div class="user-details">
+                        <h3>Alex Chan</h3>
+                        <p>DSE 2024 Candidate</p>
+                    </div>
+                </div>
+                <div class="study-streak">
+                    <div class="streak-info">
+                        <i class="fas fa-fire" style="color: #FF6B6B;"></i>
+                        <span>7 Day Streak</span>
+                    </div>
+                    <div class="streak-count">🔥 7</div>
+                </div>
+            </div>
+
+            <div class="quick-stats">
+                <h4>Today's Progress</h4>
+                <div class="stat-item">
+                    <div class="stat-label">
+                        <i class="fas fa-clock" style="color: #4ECDC4;"></i>
+                        <span>Study Time</span>
+                    </div>
+                    <div class="stat-value">2h 15m</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-label">
+                        <i class="fas fa-check-circle" style="color: #1DD1A1;"></i>
+                        <span>Completed</span>
+                    </div>
+                    <div class="stat-value">12/20</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-label">
+                        <i class="fas fa-bolt" style="color: #FECA57;"></i>
+                        <span>Focus Score</span>
+                    </div>
+                    <div class="stat-value">84%</div>
+                </div>
+            </div>
+
+            <div class="daily-goal">
+                <h4>Daily Goal</h4>
+                <div class="goal-progress">
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 65%"></div>
+                    </div>
+                    <span>65%</span>
+                </div>
+                <p>Complete 3 more lessons to reach goal</p>
+            </div>
+
+            <div class="upcoming-tasks">
+                <h4>Upcoming Tasks</h4>
+                <div class="task-list">
+                    <div class="task-item">
+                        <div class="task-check">
+                            <div class="check-circle"></div>
+                        </div>
+                        <div class="task-content">
+                            <p>Maths Calculus Review</p>
+                            <span class="task-time">Due: Today 6 PM</span>
+                        </div>
+                        <div class="task-priority high"></div>
+                    </div>
+                    <div class="task-item">
+                        <div class="task-check">
+                            <div class="check-circle"></div>
+                        </div>
+                        <div class="task-content">
+                            <p>English Essay Practice</p>
+                            <span class="task-time">Due: Tomorrow</span>
+                        </div>
+                        <div class="task-priority medium"></div>
+                    </div>
+                    <div class="task-item">
+                        <div class="task-check">
+                            <div class="check-circle"></div>
+                        </div>
+                        <div class="task-content">
+                            <p>Past Paper 2022 Q5-8</p>
+                            <span class="task-time">Due: Friday</span>
+                        </div>
+                        <div class="task-priority low"></div>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <div class="main-content">
+            <!-- Welcome Section -->
+            <section class="welcome-section">
+                <div class="welcome-header">
+                    <h1>Welcome back, Alex! 👋</h1>
+                    <p>Ready to continue your DSE preparation journey?</p>
+                </div>
+                <div class="focus-timer">
+                    <div class="timer-display">
+                        <i class="fas fa-clock"></i>
+                        <span>Focus Timer: 25:00</span>
+                    </div>
+                    <div class="timer-controls">
+                        <button class="timer-btn start-btn">
+                            <i class="fas fa-play"></i> Start
+                        </button>
+                        <button class="timer-btn pause-btn">
+                            <i class="fas fa-pause"></i> Pause
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Study Hub -->
+            <section id="study" class="study-hub">
+                <div class="section-header">
+                    <h2><i class="fas fa-book-open"></i> Study Hub</h2>
+                    <div class="subject-filters">
+                        <button class="filter-btn active">All</button>
+                        <button class="filter-btn">Maths</button>
+                        <button class="filter-btn">English</button>
+                        <button class="filter-btn">Chinese</button>
+                        <button class="filter-btn">LS</button>
+                    </div>
+                </div>
+
+                <div class="study-grid">
+                    <!-- Featured Lesson -->
+                    <div class="featured-lesson">
+                        <div class="lesson-badge">Recommended</div>
+                        <div class="lesson-content">
+                            <h3>Calculus: Differentiation</h3>
+                            <p>Master the fundamentals of derivatives with interactive examples</p>
+                            <div class="lesson-meta">
+                                <span><i class="fas fa-clock"></i> 45 min</span>
+                                <span><i class="fas fa-star"></i> 4.8</span>
+                                <span><i class="fas fa-users"></i> 1.2k students</span>
+                            </div>
+                            <button class="start-lesson-btn">
+                                <i class="fas fa-play-circle"></i> Start Lesson
+                            </button>
+                        </div>
+                        <div class="lesson-preview">
+                            <div class="formula-box">
+                                <code>f'(x) = lim(h→0) [f(x+h)-f(x)]/h</code>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Quick Study Cards -->
+                    <div class="study-card">
+                        <div class="card-header">
+                            <i class="fas fa-video" style="color: #FF9FF3;"></i>
+                            <h4>Video Lessons</h4>
+                        </div>
+                        <p>Watch expert explanations of complex topics</p>
+                        <div class="card-stats">
+                            <span>24 lessons</span>
+                            <span class="new-badge">3 new</span>
+                        </div>
+                    </div>
+
+                    <div class="study-card">
+                        <div class="card-header">
+                            <i class="fas fa-file-alt" style="color: #54A0FF;"></i>
+                            <h4>Study Notes</h4>
+                        </div>
+                        <p>Comprehensive notes for all DSE subjects</p>
+                        <div class="card-stats">
+                            <span>156 notes</span>
+                            <span class="updated-badge">Updated</span>
+                        </div>
+                    </div>
+
+                    <div class="study-card">
+                        <div class="card-header">
+                            <i class="fas fa-question-circle" style="color: #00D2D3;"></i>
+                            <h4>Q&A Forum</h4>
+                        </div>
+                        <p>Get answers from teachers and peers</p>
+                        <div class="card-stats">
+                            <span>245 questions</span>
+                            <span class="active-badge">Live now</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- AI Practice Zone -->
+            <section id="practice" class="ai-practice-section">
+                <div class="section-header">
+                    <h2><i class="fas fa-robot"></i> AI Practice Zone</h2>
+                    <p>Personalized exercises based on your progress</p>
+                </div>
+
+                <div class="practice-container">
+                    <div class="ai-chatbot">
+                        <div class="chat-header">
+                            <div class="ai-avatar">
+                                <i class="fas fa-robot"></i>
+                            </div>
+                            <div class="ai-info">
+                                <h4>StudyBot AI</h4>
+                                <p>Online • Ready to help</p>
+                            </div>
+                        </div>
+                        <div class="chat-messages">
+                            <div class="message ai-message">
+                                <p>Hi Alex! I noticed you struggled with probability questions. Want to practice some?</p>
+                            </div>
+                            <div class="message user-message">
+                                <p>Yes, please generate some practice questions!</p>
+                            </div>
+                        </div>
+                        <div class="chat-input">
+                            <input type="text" placeholder="Ask StudyBot anything...">
+                            <button class="send-btn">
+                                <i class="fas fa-paper-plane"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="quick-practice">
+                        <h4>Quick Practice</h4>
+                        <div class="practice-options">
+                            <button class="practice-option">
+                                <i class="fas fa-bolt"></i>
+                                <span>5-Min Quiz</span>
+                            </button>
+                            <button class="practice-option">
+                                <i class="fas fa-brain"></i>
+                                <span>Weak Area Focus</span>
+                            </button>
+                            <button class="practice-option">
+                                <i class="fas fa-history"></i>
+                                <span>Past Paper Drill</span>
+                            </button>
+                        </div>
+                        
+                        <div class="generated-question">
+                            <h5>Generated Question:</h5>
+                            <p>If the probability of rain tomorrow is 0.3 and the probability of having a test is 0.4, what is the probability of having rain AND a test, assuming they're independent?</p>
+                            <div class="answer-input">
+                                <input type="text" placeholder="Your answer...">
+                                <button class="submit-btn">Submit</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Progress Analytics -->
+            <section id="progress" class="progress-section">
+                <div class="section-header">
+                    <h2><i class="fas fa-chart-bar"></i> Your Progress</h2>
+                    <div class="time-range">
+                        <select>
+                            <option>Last 7 days</option>
+                            <option>Last 30 days</option>
+                            <option>All time</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="progress-grid">
+                    <div class="progress-card">
+                        <h4>Study Time Distribution</h4>
+                        <div class="subject-distribution">
+                            <div class="subject-bar" style="--width: 35%; --color: #FF9FF3;">
+                                <span>Maths</span>
+                                <span>35%</span>
+                            </div>
+                            <div class="subject-bar" style="--width: 25%; --color: #54A0FF;">
+                                <span>English</span>
+                                <span>25%</span>
+                            </div>
+                            <div class="subject-bar" style="--width: 20%; --color: #00D2D3;">
+                                <span>Chinese</span>
+                                <span>20%</span>
+                            </div>
+                            <div class="subject-bar" style="--width: 15%; --color: #FECA57;">
+                                <span>LS</span>
+                                <span>15%</span>
+                            </div>
+                            <div class="subject-bar" style="--width: 5%; --color: #FF6B6B;">
+                                <span>Others</span>
+                                <span>5%</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="progress-card">
+                        <h4>Accuracy Trend</h4>
+                        <div class="trend-chart">
+                            <!-- Simple trend visualization -->
+                            <div class="trend-line">
+                                <div class="trend-point" style="--y: 65%;"></div>
+                                <div class="trend-point" style="--y: 70%;"></div>
+                                <div class="trend-point" style="--y: 75%;"></div>
+                                <div class="trend-point" style="--y: 82%;"></div>
+                                <div class="trend-point" style="--y: 85%;"></div>
+                            </div>
+                        </div>
+                        <p class="trend-info">+20% improvement in 2 weeks</p>
+                    </div>
+
+                    <div class="progress-card">
+                        <h4>Weekly Goals</h4>
+                        <div class="weekly-goals">
+                            <div class="goal-item">
+                                <div class="goal-check">
+                                    <i class="fas fa-check-circle"></i>
+                                </div>
+                                <div class="goal-details">
+                                    <p>Complete 10 Maths exercises</p>
+                                    <span class="goal-progress">10/10 done</span>
+                                </div>
+                            </div>
+                            <div class="goal-item">
+                                <div class="goal-check">
+                                    <div class="circle"></div>
+                                </div>
+                                <div class="goal-details">
+                                    <p>Review 5 past papers</p>
+                                    <span class="goal-progress">3/5 done</span>
+                                </div>
+                            </div>
+                            <div class="goal-item">
+                                <div class="goal-check">
+                                    <div class="circle"></div>
+                                </div>
+                                <div class="goal-details">
+                                    <p>Study 15 hours</p>
+                                    <span class="goal-progress">9/15 hours</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Motivation Section -->
+            <section class="motivation-section">
+                <div class="motivation-card">
+                    <div class="motivation-content">
+                        <h3>Keep going! 🚀</h3>
+                        <p>"Consistency is the key to mastering DSE. Every minute you study brings you closer to your goal."</p>
+                        <div class="motivation-stats">
+                            <div class="motivation-stat">
+                                <strong>1,254</strong>
+                                <span>students ahead of you today</span>
+                            </div>
+                            <div class="motivation-stat">
+                                <strong>98%</strong>
+                                <span>of consistent users improve</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="motivation-image">
+                        <i class="fas fa-medal"></i>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Bottom Navigation (Mobile) -->
+    <nav class="bottom-nav">
+        <a href="#" class="bottom-nav-item active">
+            <i class="fas fa-home"></i>
+            <span>Home</span>
+        </a>
+        <a href="#study" class="bottom-nav-item">
+            <i class="fas fa-book"></i>
+            <span>Study</span>
+        </a>
+        <a href="#practice" class="bottom-nav-item">
+            <i class="fas fa-pen"></i>
+            <span>Practice</span>
+        </a>
+        <a href="#progress" class="bottom-nav-item">
+            <i class="fas fa-chart-bar"></i>
+            <span>Progress</span>
+        </a>
+        <a href="#profile" class="bottom-nav-item">
+            <i class="fas fa-user"></i>
+            <span>Profile</span>
+        </a>
+    </nav>
+
+    <!-- Focus Mode Modal -->
+    <div class="focus-modal" id="focusModal">
+        <div class="focus-modal-content">
+            <div class="focus-header">
+                <h3><i class="fas fa-crosshairs"></i> Focus Mode</h3>
+                <button class="close-focus">&times;</button>
+            </div>
+            <div class="focus-timer-large">
+                <div class="time-display">25:00</div>
+                <div class="timer-controls-large">
+                    <button class="control-btn"><i class="fas fa-play"></i></button>
+                    <button class="control-btn"><i class="fas fa-pause"></i></button>
+                    <button class="control-btn"><i class="fas fa-redo"></i></button>
+                </div>
+            </div>
+            <div class="focus-tips">
+                <p><i class="fas fa-lightbulb"></i> Tip: Close all distracting tabs for better focus</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
